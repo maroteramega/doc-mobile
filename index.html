@@ -545,7 +545,7 @@ footer .base b{color:#dfe3f5}
         <div class="brand" style="margin-bottom:11px"><div class="mk"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><div><b>دوك موبايل</b><small>DOC MOBILE LAB</small></div></div>
         <p>ورشة صيانة موبايلات في سموحة، بنشخّص الأول وبنصلّح بقطع أصلية أو بجودة أصلية، وبضمان مكتوب.</p>
         <div class="soc">
-          <a href="https://wa.me/201067763081" target="_blank" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-12.6 7.3L3 20l1.3-5.2A8.4 8.4 0 1121 11.5z"/></svg></a>
+          <a href="#demo201067763081" target="_blank" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-12.6 7.3L3 20l1.3-5.2A8.4 8.4 0 1121 11.5z"/></svg></a>
           <a href="tel:01067763081" aria-label="اتصال"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></a>
           <a href="#book" aria-label="حجز"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg></a>
         </div>
@@ -604,7 +604,7 @@ function doBook(ids,doneId){
   const no='DM-'+Math.floor(100000+Math.random()*900000);
   const est=price();
   const lines=[`تذكرة صيانة ${no}`,`الجهاز: ${brand.value} ${model.value.trim()}`,`المشكلة: ${issue.value}`,`السعر التقديري: ${est.toLocaleString('en-US')} ج`,`الاسم: ${name.value.trim()}`,`الموبايل: ${phone.value.trim()}`,addr&&addr.value.trim()?`العنوان: ${addr.value.trim()}`:'الاستلام من الفرع'];
-  const wa='https://wa.me/201067763081?text='+encodeURIComponent(lines.join('\n'));
+  const wa='#demo201067763081?text='+encodeURIComponent(lines.join('\n'));
   const box=g(doneId);
   box.hidden=false;
   box.innerHTML=`<div class="ticket"><div class="ok"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
@@ -637,5 +637,32 @@ document.addEventListener('keydown',e=>{
   if((e.ctrlKey||e.metaKey)&&['u','s','p','a','c'].includes(k)&&e.target.tagName!=='INPUT'&&e.target.tagName!=='TEXTAREA')e.preventDefault();
 });
 </script>
+<style id="wt-demo-style">
+#wt-demo-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;background:rgba(12,12,16,.94);color:#fff;font:700 13px/1.5 system-ui,"Segoe UI",Tahoma,Arial,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 28px rgba(0,0,0,.3);letter-spacing:.2px;direction:rtl;pointer-events:none}
+#wt-demo-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:2147483001;max-width:min(92vw,470px);background:#0f0f14;color:#fff;border:1px solid rgba(255,255,255,.16);padding:14px 18px;border-radius:14px;font:600 14px/1.75 system-ui,"Segoe UI",Tahoma,Arial,sans-serif;text-align:center;direction:rtl;box-shadow:0 14px 38px rgba(0,0,0,.4);opacity:0;transition:opacity .25s;pointer-events:none}
+#wt-demo-toast.on{opacity:1}
+@media(max-width:900px){#wt-demo-badge{left:10px;bottom:86px;font-size:12px;padding:8px 13px}#wt-demo-toast{bottom:156px;font-size:13px}}
+</style>
+<div id="wt-demo-badge">نموذج استرشادي · ويب تك</div>
+<div id="wt-demo-toast" role="status"></div>
+<script id="wt-demo-js">(function(){
+var MSG='ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات. للتواصل مع عمرو: 01067763081';
+var t=document.getElementById('wt-demo-toast'),tm;
+function toast(m){if(!t)return;t.textContent=m;t.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){t.classList.remove('on')},4800);}
+function isWa(h){return !!h&&(h.indexOf('wa.me')>-1||h.indexOf('api.whatsapp')>-1||h.indexOf('#demo')===0);}
+function kill(){var l=document.querySelectorAll('a[href]');for(var i=0;i<l.length;i++){var a=l[i],h=a.getAttribute('href');if(isWa(h)&&h!=='#demo'){a.setAttribute('href','#demo');a.removeAttribute('target');}}}
+document.addEventListener('click',function(e){
+var el=e.target;
+var a=el&&el.closest?el.closest('a[href]'):null;
+if(a&&isWa(a.getAttribute('href'))){e.preventDefault();e.stopPropagation();toast(MSG);return;}
+var b=el&&el.closest?el.closest('button,[role="button"]'):null;
+if(b){var s=(b.textContent||'').replace(/\s+/g,' ').trim();
+if(/^(تأكيد (الحجز|الطلب|الدور|الإرسال|الحضور)|أكد (الحجز|الطلب)|إرسال (الطلب|الحجز|الرسالة|الاستفسار)|تأكيد)$/.test(s)){e.preventDefault();e.stopPropagation();toast(MSG);}}
+},true);
+document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();toast(MSG);},true);
+var ow=window.open;window.open=function(u){if(isWa(String(u))){toast(MSG);return null;}return ow.apply(window,arguments);};
+kill();setTimeout(kill,700);setTimeout(kill,2000);
+try{new MutationObserver(kill).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
+})();</script>
 </body>
 </html>
