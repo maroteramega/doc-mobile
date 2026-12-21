@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دوك موبايل | صيانة موبايلات بضمان - الإسكندرية</title>
+<meta name="description" content="دوك موبايل - صيانة شاشات وبطاريات ولوحات بقطع أصلية وضمان 3 شهور. تسعير فوري واستلام من البيت. 01067763081">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#f7f8fc; --card:#ffffff; --ink:#0e1330; --ink2:#2b3155; --muted:#6b7290;
+  --violet:#6a4cff; --violet-d:#4a2fe0; --violet-l:#ece7ff;
+  --mint:#0fbf8f; --mint-l:#e2f8f1; --amber:#f5a524;
+  --line:#e4e7f2; --shadow:0 22px 50px -34px rgba(14,19,48,.55);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:var(--white);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.6;
+  background-image:linear-gradient(rgba(14,19,48,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(14,19,48,.035) 1px,transparent 1px);background-size:56px 56px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92%);margin:0 auto;position:relative;z-index:1}
+.mono{font-family:'Space Mono',monospace;letter-spacing:.02em}
+.m-only{display:none!important}
+h1,h2,h3{line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:'Space Mono',monospace;font-size:11.5px;font-weight:700;color:var(--violet);text-transform:uppercase}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--violet);border-radius:2px}
+
+/* header */
+.dtop{position:sticky;top:0;z-index:90;background:rgba(247,248,252,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.dtop .in{width:min(1180px,92%);margin:0 auto;display:flex;align-items:center;gap:24px;padding:13px 0}
+.brand{display:flex;align-items:center;gap:11px}
+.brand .mk{width:44px;height:44px;border-radius:13px;background:linear-gradient(150deg,var(--violet),var(--violet-d));display:grid;place-items:center;box-shadow:0 12px 24px -14px rgba(106,76,255,.9)}
+.brand .mk svg{width:23px;height:23px;stroke:#fff;fill:none;stroke-width:1.9}
+.brand b{font-size:20px;display:block;line-height:1}
+.brand small{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.18em;color:var(--violet);display:block;margin-top:5px}
+.dnav{display:flex;gap:20px;margin-inline-start:auto;font-size:14px;font-weight:600;color:var(--ink2)}
+.dnav a{padding:6px 0;position:relative;transition:.2s}
+.dnav a:hover{color:var(--violet)}
+.dnav a::after{content:"";position:absolute;bottom:0;right:0;left:0;height:2px;background:var(--violet);transform:scaleX(0);transition:.25s}
+.dnav a:hover::after{transform:scaleX(1)}
+.dtop .call{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;direction:ltr;color:var(--ink2)}
+.dtop .call svg{width:16px;height:16px;stroke:var(--mint);fill:none;stroke-width:2}
+.dtop .ord{padding:12px 19px;border-radius:12px;background:var(--ink);color:#fff;font-weight:700;font-size:13.5px;display:flex;align-items:center;gap:8px;transition:.2s}
+.dtop .ord:hover{background:var(--violet);transform:translateY(-1px)}
+.dtop .ord svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2}
+</style>
+</head>
+<body>
+<style>
+/* hero */
+.hero{padding:48px 0 40px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;top:-180px;left:-140px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(106,76,255,.16),transparent 65%)}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.hero h1{font-size:clamp(33px,4vw,55px);margin:14px 0 14px}
+.hero h1 em{font-style:normal;color:var(--violet);position:relative}
+.hero h1 em::after{content:"";position:absolute;right:0;left:0;bottom:5px;height:10px;background:var(--violet-l);z-index:-1}
+.hero p.lead{font-size:16px;color:var(--muted);line-height:1.8;max-width:480px}
+.hero .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hero .badges span{display:inline-flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 13px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.hero .badges svg{width:14px;height:14px;stroke:var(--mint);fill:none;stroke-width:2.4}
+/* calculator */
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);margin-top:26px}
+.calc .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.calc .hd b{font-size:16px}
+.calc .hd span{font-family:'Space Mono',monospace;font-size:10.5px;color:var(--muted);background:var(--white);padding:5px 9px;border-radius:7px;border:1px solid var(--line)}
+.calc .lb{font-size:12px;font-weight:700;color:var(--ink2);margin-bottom:8px;display:block}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:16px}
+.bgrid button{padding:9px 4px;border-radius:10px;border:1.5px solid var(--line);background:var(--white);font-size:11.5px;font-weight:700;color:var(--ink2);transition:.18s}
+.bgrid button:hover{border-color:var(--violet)}
+.bgrid button.on{background:var(--violet);border-color:var(--violet);color:#fff}
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:16px}
+.igrid button{display:flex;align-items:center;gap:8px;padding:10px 11px;border-radius:10px;border:1.5px solid var(--line);background:var(--white);font-size:12.5px;font-weight:600;color:var(--ink2);text-align:right;transition:.18s}
+.igrid button:hover{border-color:var(--violet)}
+.igrid button.on{background:var(--violet-l);border-color:var(--violet);color:var(--violet-d)}
+.igrid svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.9;flex:0 0 auto}
+.calc .out{background:var(--ink);border-radius:14px;padding:16px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.calc .out .t{font-size:11.5px;color:#9aa2c7;font-family:'Space Mono',monospace;display:block;margin-bottom:5px}
+.calc .out .v{font-family:'Space Mono',monospace;font-size:24px;font-weight:700;color:#fff}
+.calc .out .v small{font-size:12px;color:#9aa2c7}
+.calc .out button{background:var(--violet);color:#fff;padding:12px 16px;border-radius:11px;font-weight:700;font-size:12.5px;white-space:nowrap;transition:.2s}
+.calc .out button:hover{background:#7d63ff}
+.calc .hint{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.7}
+/* hero art */
+.hero .art{position:relative}
+.hero .art .dev{background:linear-gradient(160deg,#171d3f,#0e1330);border-radius:26px;padding:26px;color:#fff;box-shadow:0 34px 60px -34px rgba(14,19,48,.7);position:relative;overflow:hidden}
+.hero .art .dev::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 0%,rgba(106,76,255,.5),transparent 55%)}
+.hero .art .dev .ph{width:150px;height:280px;border-radius:22px;border:3px solid rgba(255,255,255,.18);background:linear-gradient(180deg,#232a54,#151a38);margin:0 auto;position:relative;z-index:1;display:grid;place-items:center}
+.hero .art .dev .ph .scr{width:120px;height:200px;border-radius:12px;background:linear-gradient(150deg,rgba(106,76,255,.55),rgba(15,191,143,.4));display:grid;place-items:center;font-family:'Space Mono',monospace;font-size:11px;color:#fff;text-align:center;line-height:1.6}
+.hero .art .dev .tags{display:flex;justify-content:space-between;margin-top:20px;position:relative;z-index:1}
+.hero .art .dev .tags div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:11px;padding:9px 11px;text-align:center;flex:1;margin:0 4px}
+.hero .art .dev .tags b{display:block;font-family:'Space Mono',monospace;font-size:14px}
+.hero .art .dev .tags span{font-size:10px;color:#9aa2c7}
+.hero .art .float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 14px;box-shadow:var(--shadow);display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700}
+.hero .art .float.a{top:16px;left:-18px}
+.hero .art .float.b{bottom:26px;right:-14px}
+.hero .art .float svg{width:17px;height:17px;stroke:var(--mint);fill:none;stroke-width:2.2}
+/* strip */
+.strip{background:var(--ink);color:#dfe3f5;padding:15px 0}
+.strip .in{width:min(1180px,92%);margin:0 auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;font-weight:600}
+.strip .in div{display:flex;align-items:center;gap:8px}
+.strip .in svg{width:15px;height:15px;stroke:var(--mint);fill:none;stroke-width:2.2}
+</style>
+<style>
+section.blk{padding:62px 0}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+.shead h2{font-size:clamp(25px,2.9vw,36px)}
+.shead p{color:var(--muted);font-size:14px;margin-top:8px;max-width:520px;line-height:1.75}
+/* services */
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.22s;position:relative;overflow:hidden}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(106,76,255,.45)}
+.svc .ic{width:46px;height:46px;border-radius:13px;background:var(--violet-l);display:grid;place-items:center;margin-bottom:14px}
+.svc .ic svg{width:22px;height:22px;stroke:var(--violet);fill:none;stroke-width:1.9}
+.svc h3{font-size:16.5px;margin-bottom:7px}
+.svc p{font-size:12.5px;color:var(--muted);line-height:1.7;min-height:40px}
+.svc .prow{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding-top:13px;border-top:1px dashed var(--line)}
+.svc .prow span{font-size:11px;color:var(--muted)}
+.svc .prow b{font-family:'Space Mono',monospace;font-size:15px;color:var(--violet-d)}
+.svc .tm{position:absolute;top:18px;left:18px;font-family:'Space Mono',monospace;font-size:10px;color:var(--mint);background:var(--mint-l);padding:4px 8px;border-radius:6px}
+/* brands */
+.brands{display:flex;gap:10px;flex-wrap:wrap}
+.brands div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 18px;font-weight:700;font-size:13.5px;color:var(--ink2);transition:.2s}
+.brands div:hover{border-color:var(--violet);color:var(--violet)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.stp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;position:relative}
+.stp::before{counter-increment:s;content:"0" counter(s);font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:var(--violet);background:var(--violet-l);padding:5px 9px;border-radius:7px;display:inline-block;margin-bottom:12px}
+.stp h3{font-size:15px;margin-bottom:6px}
+.stp p{font-size:12px;color:var(--muted);line-height:1.7}
+.stp::after{content:"→";position:absolute;top:26px;left:-13px;color:var(--line);font-size:18px}
+.stp:first-child::after{display:none}
+/* table */
+.ptab{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ptab table{width:100%;border-collapse:collapse;font-size:13.5px}
+.ptab th{background:var(--white);text-align:right;padding:14px 18px;font-size:12px;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line)}
+.ptab td{padding:14px 18px;border-bottom:1px solid var(--line)}
+.ptab tr:last-child td{border:none}
+.ptab tr:hover td{background:#fbfaff}
+.ptab td b{font-family:'Space Mono',monospace;color:var(--violet-d)}
+.ptab td .w{font-size:11px;color:var(--mint);font-weight:700}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.rev .st{color:var(--amber);font-size:13px;letter-spacing:2px;margin-bottom:10px}
+.rev p{font-size:13px;line-height:1.85;color:var(--ink2)}
+.rev .who{display:flex;align-items:center;gap:10px;margin-top:15px;padding-top:13px;border-top:1px dashed var(--line)}
+.rev .av{width:34px;height:34px;border-radius:50%;background:var(--violet-l);color:var(--violet);display:grid;place-items:center;font-weight:700;font-size:13px}
+.rev .who b{font-size:12.5px;display:block}
+.rev .who span{font-size:10.5px;color:var(--muted)}
+</style>
+<style>
+/* booking */
+.book{background:linear-gradient(150deg,#141a3a,#0e1330);border-radius:24px;padding:34px;color:#fff;display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;position:relative;overflow:hidden}
+.book::after{content:"";position:absolute;bottom:-140px;left:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(106,76,255,.45),transparent 70%)}
+.book .info h2{font-size:clamp(24px,2.6vw,32px);color:#fff;margin:12px 0 14px}
+.book .info p{color:#aeb5d6;font-size:14px;line-height:1.85;max-width:330px}
+.book .info .pts{margin-top:20px}
+.book .info .pts div{display:flex;align-items:center;gap:9px;font-size:13px;color:#d5daf0;padding:7px 0}
+.book .info .pts svg{width:16px;height:16px;stroke:var(--mint);fill:none;stroke-width:2.4;flex:0 0 auto}
+.book form{background:#fff;border-radius:18px;padding:22px;position:relative;z-index:1}
+.book .row2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.fld{margin-bottom:12px}
+.fld label{font-size:12px;font-weight:700;color:var(--ink2);display:block;margin-bottom:6px}
+.fld input,.fld select,.fld textarea{width:100%;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--white);font-family:inherit;font-size:13.5px;color:var(--ink);outline:none;transition:.2s}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--violet);background:#fff;box-shadow:0 0 0 3px rgba(106,76,255,.13)}
+.fld .err{color:#d93025;font-size:11px;margin-top:4px;font-weight:700;display:none}
+.fld.bad input,.fld.bad textarea,.fld.bad select{border-color:#d93025}
+.fld.bad .err{display:block}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.seg button{padding:10px;border-radius:10px;border:1.5px solid var(--line);font-weight:700;font-size:12.5px;background:var(--white);transition:.2s}
+.seg button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.submit{width:100%;padding:14px;border-radius:12px;background:var(--violet);color:#fff;font-weight:700;font-size:14.5px;transition:.2s;margin-top:4px}
+.submit:hover{background:var(--violet-d)}
+.book .note{font-size:11px;color:var(--muted);text-align:center;margin-top:10px}
+.ticket{text-align:center;padding:16px 6px}
+.ticket .ok{width:64px;height:64px;border-radius:50%;background:var(--mint-l);display:grid;place-items:center;margin:0 auto 14px}
+.ticket .ok svg{width:30px;height:30px;stroke:var(--mint);fill:none;stroke-width:2.6}
+.ticket h3{font-size:19px;margin-bottom:6px}
+.ticket p{font-size:13px;color:var(--muted);line-height:1.8}
+.ticket .no{font-family:'Space Mono',monospace;font-size:22px;font-weight:700;color:var(--violet);background:var(--violet-l);border-radius:12px;padding:12px;margin:14px 0;letter-spacing:.06em}
+.ticket .det{text-align:right;font-size:12.5px;border-top:1px dashed var(--line);padding-top:12px}
+.ticket .det div{display:flex;justify-content:space-between;padding:4px 0;color:var(--muted)}
+.ticket .det b{color:var(--ink)}
+.ticket a.wa{display:block;margin-top:14px;background:var(--mint);color:#fff;padding:13px;border-radius:11px;font-weight:700;font-size:13.5px}
+/* faq */
+.faq{display:grid;gap:10px;max-width:820px;margin:0 auto}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.q button{width:100%;text-align:right;padding:16px 18px;font-weight:700;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.q button span{color:var(--violet);font-size:19px;line-height:1;transition:.25s}
+.q .a{max-height:0;overflow:hidden;transition:.3s;padding:0 18px;font-size:13px;color:var(--muted);line-height:1.85}
+.q.on .a{max-height:220px;padding:0 18px 16px}
+.q.on button span{transform:rotate(45deg)}
+/* footer */
+footer{background:var(--ink);color:#c8cee8;padding:44px 0 24px;margin-top:20px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:13.5px;margin-bottom:13px}
+footer a,footer p{font-size:12.5px;color:#9aa2c7;line-height:2;display:block}
+footer a:hover{color:#fff}
+footer .brand b{color:#fff}
+footer .brand small{color:#8f7bff}
+footer .soc{display:flex;gap:8px;margin-top:13px}
+footer .soc a{width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.07);display:grid;place-items:center}
+footer .soc a:hover{background:var(--violet)}
+footer .soc svg{width:15px;height:15px;stroke:#dfe3f5;fill:none;stroke-width:1.9}
+footer .base{margin-top:30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11.5px;color:#7d85ab}
+footer .base b{color:#dfe3f5}
+</style>
+<style>
+@media(max-width:900px){
+  .d-only{display:none!important}
+  .m-only{display:block!important}
+  body{padding-bottom:72px}
+  .mtop{position:sticky;top:0;z-index:90;background:rgba(247,248,252,.96);backdrop-filter:blur(14px);padding:10px 15px;display:flex!important;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+  .mtop .lg{display:flex;align-items:center;gap:8px}
+  .mtop .lg .mk{width:34px;height:34px;border-radius:10px;background:linear-gradient(150deg,var(--violet),var(--violet-d));display:grid;place-items:center}
+  .mtop .lg svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:1.9}
+  .mtop .lg b{font-size:16px;display:block;line-height:1}
+  .mtop .lg small{font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.16em;color:var(--violet)}
+  .mtop .cl{width:38px;height:38px;border-radius:11px;background:var(--violet-l);display:grid;place-items:center}
+  .mtop .cl svg{width:18px;height:18px;stroke:var(--violet);fill:none;stroke-width:2}
+  .mhero{padding:14px 15px 0}
+  .mhero .card{background:linear-gradient(160deg,#171d3f,#0e1330);border-radius:22px;padding:20px;color:#fff;position:relative;overflow:hidden}
+  .mhero .card::after{content:"";position:absolute;top:-60px;left:-40px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(106,76,255,.55),transparent 70%)}
+  .mhero .card .pl{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 11px;font-size:10.5px;font-weight:700;margin-bottom:11px}
+  .mhero .card h1{font-size:26px;line-height:1.25;position:relative;z-index:1}
+  .mhero .card h1 em{font-style:normal;color:#a48cff}
+  .mhero .card p{color:#aeb5d6;font-size:12px;margin-top:7px;line-height:1.7}
+  .mhero .card .pr{margin-top:15px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px;display:flex;align-items:center;justify-content:space-between}
+  .mhero .card .pr div span{font-family:'Space Mono',monospace;font-size:9.5px;color:#9aa2c7;display:block}
+  .mhero .card .pr div b{font-family:'Space Mono',monospace;font-size:17px}
+  .mhero .card .pr a{background:var(--violet);color:#fff;padding:9px 14px;border-radius:9px;font-size:12px;font-weight:700}
+  .mquick{display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+  .mquick a{background:#fff;border:1px solid var(--line);border-radius:13px;padding:11px 4px;text-align:center;font-size:10.5px;font-weight:700;color:var(--ink2)}
+  .mquick svg{width:20px;height:20px;stroke:var(--violet);fill:none;stroke-width:1.9;margin:0 auto 4px;display:block}
+  .msec{padding:24px 15px 0}
+  .msec .sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .msec .sh h2{font-size:19px}
+  .msec .sh span{font-family:'Space Mono',monospace;font-size:10px;color:var(--violet)}
+  .ichips{display:flex!important;gap:7px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .ichips::-webkit-scrollbar{display:none}
+  .ichips button{flex:0 0 auto;padding:9px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-size:11.5px;font-weight:700;color:var(--ink2)}
+  .ichips button.on{background:var(--violet);border-color:var(--violet);color:#fff}
+  .mquote{margin-top:11px;background:var(--ink);border-radius:15px;padding:15px;color:#fff;display:flex!important;align-items:center;justify-content:space-between}
+  .mquote span{font-family:'Space Mono',monospace;font-size:10px;color:#9aa2c7;display:block;margin-bottom:4px}
+  .mquote b{font-family:'Space Mono',monospace;font-size:19px}
+  .mquote a{background:var(--violet);color:#fff;padding:10px 14px;border-radius:9px;font-size:11.5px;font-weight:700}
+  .msvc{display:grid!important;gap:9px;margin-top:12px}
+  .msrow{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;display:flex!important;align-items:center;gap:11px}
+  .msrow .ic{width:38px;height:38px;border-radius:11px;background:var(--violet-l);display:grid;place-items:center;flex:0 0 auto}
+  .msrow .ic svg{width:18px;height:18px;stroke:var(--violet);fill:none;stroke-width:1.9}
+  .msrow .n{flex:1;min-width:0}
+  .msrow .n b{font-size:13px;display:block}
+  .msrow .n p{font-size:10.5px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .msrow .p{font-family:'Space Mono',monospace;font-size:12.5px;font-weight:700;color:var(--violet-d)}
+  .mbook{margin:22px 15px 0;background:linear-gradient(150deg,#141a3a,#0e1330);border-radius:20px;padding:17px}
+  .mbook h3{color:#fff;font-size:18px;margin-bottom:5px}
+  .mbook p{color:#aeb5d6;font-size:11.5px;margin-bottom:13px}
+  .mbook form{background:#fff;border-radius:14px;padding:15px}
+  .mbook .row2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .mbook .submit{padding:13px;font-size:13.5px}
+  .msteps{margin:22px 15px 0}
+  .mstep{display:flex!important;gap:11px;padding:11px 0;border-bottom:1px dashed var(--line)}
+  .mstep i{width:26px;height:26px;border-radius:8px;background:var(--violet-l);color:var(--violet);font-family:'Space Mono',monospace;font-size:11px;font-style:normal;font-weight:700;display:grid;place-items:center;flex:0 0 auto}
+  .mstep b{font-size:13px;display:block}
+  .mstep span{font-size:11px;color:var(--muted)}
+  .mfaq{margin:22px 15px 0}
+  .mbnav{position:fixed;bottom:0;left:0;right:0;z-index:94;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:grid!important;grid-template-columns:repeat(4,1fr)!important;padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+  .mbnav a{display:grid;place-items:center;gap:3px;font-size:9.5px;font-weight:700;color:#9aa2c7}
+  .mbnav a.on{color:var(--violet)}
+  .mbnav svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9}
+  footer{padding:30px 15px 18px;margin-top:26px}
+  footer .cols{grid-template-columns:1fr 1fr;gap:20px}
+  .book,.sv,.revs,.steps{grid-template-columns:1fr}
+}
+</style>
+<!-- mobile top -->
+<div class="mtop m-only">
+  <div class="lg">
+    <div class="mk"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+    <div><b>دوك موبايل</b><small>DOC MOBILE · LAB</small></div>
+  </div>
+  <a href="tel:01067763081" class="cl"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></a>
+</div>
+
+<!-- mobile hero -->
+<div class="mhero m-only">
+  <div class="card">
+    <div class="pl">⚡ تسعير فوري قبل ما تسيب موبايلك</div>
+    <h1>صيانة موبايلات <em>بقطع أصلية</em> وضمان 3 شهور</h1>
+    <p>شاشة، بطارية، مدخل شحن، سوفت وير — بنشخّص الأول وبعدين نصلّح.</p>
+    <div class="pr">
+      <div><span>الشاشة من</span><b>650 ج</b></div>
+      <a href="#mbook">احجز صيانة</a>
+    </div>
+  </div>
+  <div class="mquick">
+    <a href="#mquote"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>تسعير فوري</a>
+    <a href="#mbook"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>احجز</a>
+    <a href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>اتصل</a>
+  </div>
+</div>
+
+<!-- desktop header -->
+<header class="dtop d-only">
+  <div class="in">
+    <a href="#" class="brand"><div class="mk"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><div><b>دوك موبايل</b><small>DOC MOBILE LAB</small></div></a>
+    <nav class="dnav"><a href="#services">الخدمات</a><a href="#prices">الأسعار</a><a href="#how">بنشتغل إزاي</a><a href="#faq">أسئلة</a><a href="#book">احجز</a></nav>
+    <a href="tel:01067763081" class="call"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>01067763081</a>
+    <a href="#book" class="ord"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>احجز صيانة</a>
+  </div>
+</header>
+
+<!-- desktop hero -->
+<section class="hero d-only">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="eyebrow">Mobile Repair Lab · Alexandria</span>
+        <h1>موبايلك في إيد <em>مهندسين</em><br>مش في إيد تجار</h1>
+        <p class="lead">بنشخّص الجهاز الأول وقدامك، وبعدين نقولك العيب والسعر. قطع غيار أصلية أو بجودة أصلية بضمان مكتوب 3 شهور، وكل جهاز بيخرج بشهادة فحص.</p>
+        <div class="badges">
+          <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>ضمان 3 شهور</span>
+          <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>تشخيص مجاني</span>
+          <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>استلام من البيت</span>
+        </div>
+        <div class="calc" id="calc">
+          <div class="hd"><b>اعرف السعر قبل ما تيجي</b><span class="mono">STEP 1 / 2</span></div>
+          <label class="lb">١. اختار الماركة</label>
+          <div class="bgrid" id="bgrid"></div>
+          <label class="lb">٢. اختار العيب</label>
+          <div class="igrid" id="igrid"></div>
+          <div class="out">
+            <div><span class="t">السعر التقديري</span><div class="v" id="qPrice">— <small>ج</small></div></div>
+            <button onclick="goBook()">احجز بالسعر ده</button>
+          </div>
+          <div class="hint">السعر تقديري وبيتأكد بعد الفحص. الفحص مجاني ومش بندفع حاجة لو مش عايز تصلّح.</div>
+        </div>
+      </div>
+      <div class="art">
+        <div class="dev">
+          <div class="ph"><div class="scr">DIAGNOSTIC<br>PASSED ✓<br><span style="font-size:9px;color:#c9c3ff">3 MONTHS WARRANTY</span></div></div>
+          <div class="tags">
+            <div><b>45 د</b><span>متوسط الوقت</span></div>
+            <div><b>4.9</b><span>تقييم</span></div>
+            <div><b>+9k</b><span>جهاز متصلّح</span></div>
+          </div>
+        </div>
+        <div class="float a"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>تشخيص مجاني</div>
+        <div class="float b"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>قطع أصلية</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip d-only">
+  <div class="in">
+    <div><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>ضمان مكتوب 3 شهور</div>
+    <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>معظم الإصلاحات في نفس اليوم</div>
+    <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>استلام وتوصيل من البيت</div>
+    <div><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>قطع أصلية أو بجودة أصلية</div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 10-14 0c0 4.7 7 11 7 11z"/></svg>فرع سموحة + استلام من العجمي</div>
+  </div>
+</div>
+<!-- services -->
+<section class="blk d-only" id="services">
+  <div class="wrap">
+    <div class="shead"><div><span class="eyebrow">الخدمات</span><h2 style="margin-top:10px">كل اللي بيعطّل موبايلك</h2><p>أسعار تبدأ من، والسعر النهائي بيتحدد بعد الفحص المجاني.</p></div>
+      <div class="brands"><div>آيفون</div><div>سامسونج</div><div>شاومي</div><div>أوبو</div><div>ريلمي</div><div>هونر</div><div>فيفو</div><div>ون بلس</div></div>
+    </div>
+    <div class="sv">
+      <div class="svc"><span class="tm">45 دقيقة</span><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 6h6M9 10h6"/></svg></div><h3>تغيير شاشة</h3><p>شاشات OLED و LCD بجودة أصلية، مع اختبار اللمس قبل التسليم.</p><div class="prow"><span>تبدأ من</span><b>650 ج</b></div></div>
+      <div class="svc"><span class="tm">30 دقيقة</span><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4"/></svg></div><h3>تغيير بطارية</h3><p>بطاريات بسعة حقيقية مع اختبار صحة البطارية 100% وضمان سنة على الخلية.</p><div class="prow"><span>تبدأ من</span><b>420 ج</b></div></div>
+      <div class="svc"><span class="tm">40 دقيقة</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 6h5a3 3 0 010 6H8a3 3 0 000 6h5"/></svg></div><h3>مدخل الشحن</h3><p>تغيير مدخل الشحن أو البوردة الفرعية مع تنظيف كامل للمنفذ وتجربة الشاحن الأصلي.</p><div class="prow"><span>تبدأ من</span><b>280 ج</b></div></div>
+      <div class="svc"><span class="tm">60 دقيقة</span><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/></svg></div><h3>كاميرا وسوفت وير</h3><p>تغيير كاميرا أمامية أو خلفية، أو حل مشاكل النظام والـ Bootloop بدون فقدان بيانات.</p><div class="prow"><span>تبدأ من</span><b>350 ج</b></div></div>
+      <div class="svc"><span class="tm">ساعتين</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>أجهزة وقعت في مياه</h3><p>تنظيف بالموجات فوق الصوتية وتجفيف احترافي. بنحاول ننقذ البوردة قبل أي تغيير.</p><div class="prow"><span>تبدأ من</span><b>450 ج</b></div></div>
+      <div class="svc"><span class="tm">فحص مجاني</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg></div><h3>فحص وتقرير حالة</h3><p>تقرير كامل عن البطارية والشاشة والحساسات قبل ما تشتري موبايل مستعمل.</p><div class="prow"><span>للجهاز</span><b>مجاني</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk d-only" id="how" style="padding-top:10px">
+  <div class="wrap">
+    <div class="shead"><div><span class="eyebrow">بنشتغل إزاي</span><h2 style="margin-top:10px">أربع خطوات وموبايلك رجع</h2></div></div>
+    <div class="steps">
+      <div class="stp"><h3>احجز أو كلّمنا</h3><p>قولنا نوع الجهاز والعيب، وهنبعتلك السعر التقديري على واتساب.</p></div>
+      <div class="stp"><h3>استلام من البيت</h3><p>مندوب بيستلم الجهاز من عندك في سموحة والعجمين والعطارين، أو تيجي الفرع.</p></div>
+      <div class="stp"><h3>فحص وإصلاح</h3><p>بنبعتلك تقرير الفحص وصور العيب قبل ما نبدأ، ومش بنغيّر حاجة من غير موافقتك.</p></div>
+      <div class="stp"><h3>تسليم وضمان</h3><p>الجهاز بيرجعلك بشهادة فحص وضمان 3 شهور مكتوب على الفاتورة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk d-only" id="prices" style="padding-top:10px">
+  <div class="wrap">
+    <div class="shead"><div><span class="eyebrow">أسعار شفافة</span><h2 style="margin-top:10px">جدول أسعار الصيانة</h2><p>الأسعار بالجنيه المصري وتشمل المصنعية. القطع الأصلية بتزوّد 25–40% حسب الموديل.</p></div></div>
+    <div class="ptab">
+      <table>
+        <tr><th>الجهاز</th><th>الشاشة</th><th>البطارية</th><th>مدخل الشحن</th><th>الضمان</th></tr>
+        <tr><td>آيفون 11 / 12 / 13</td><td><b>1,850 – 3,200 ج</b></td><td><b>750 ج</b></td><td><b>450 ج</b></td><td><span class="w">3 شهور</span></td></tr>
+        <tr><td>آيفون 14 / 15</td><td><b>3,900 – 6,500 ج</b></td><td><b>1,100 ج</b></td><td><b>550 ج</b></td><td><span class="w">3 شهور</span></td></tr>
+        <tr><td>سامسونج A / M</td><td><b>650 – 1,400 ج</b></td><td><b>420 ج</b></td><td><b>280 ج</b></td><td><span class="w">3 شهور</span></td></tr>
+        <tr><td>سامسونج S23 / S24</td><td><b>2,600 – 4,200 ج</b></td><td><b>850 ج</b></td><td><b>480 ج</b></td><td><span class="w">3 شهور</span></td></tr>
+        <tr><td>شاومي / ريلمي</td><td><b>700 – 1,600 ج</b></td><td><b>450 ج</b></td><td><b>300 ج</b></td><td><span class="w">3 شهور</span></td></tr>
+        <tr><td>أوبو / فيفو / هونر</td><td><b>750 – 1,900 ج</b></td><td><b>480 ج</b></td><td><b>320 ج</b></td><td><span class="w">3 شهور</span></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="blk d-only" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><div><span class="eyebrow">آراء العملاء</span><h2 style="margin-top:10px">+9,400 جهاز خرج من الورشة</h2></div>
+      <div style="display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:10px 15px"><b class="mono" style="font-size:21px">4.9</b><div style="font-size:11px;color:var(--muted)">من 1,120 تقييم<br>جوجل ماب</div></div>
+    </div>
+    <div class="revs">
+      <div class="rev"><div class="st">★★★★★</div><p>غيّرت شاشة آيفون 12 عندهم، بعتوا صور الجهاز قبل وبعد وسعرهم كان أقل من التانيين بـ400 جنيه. الضمان مكتوب على الفاتورة فعلاً.</p><div class="who"><div class="av">ك</div><div><b>كريم مصطفى</b><span>سموحة</span></div></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>موبايلي وقع في مياه وكنت متأكد إنه راح. نضّفوا البوردة ورجع شغال تاني يوم بنفس البيانات. أمانة في الشغل.</p><div class="who"><div class="av">س</div><div><b>سارة عبد الله</b><span>العجمي</span></div></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>أحسن حاجة إنهم بيقولوك العيب الحقيقي. جهازي كان بيسخن، قالولي البطارية منتفخة وصلّحوها في نص ساعة.</p><div class="who"><div class="av">ي</div><div><b>يوسف الشامي</b><span>العطارين</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk d-only" id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book">
+      <div class="info">
+        <span class="eyebrow" style="color:#a48cff">احجز صيانة</span>
+        <h2>احجز دلوقتي ومندوبنا هيوصلك</h2>
+        <p>املأ البيانات وهنبعتلك رسالة تأكيد برقم تذكرة. الاستلام والتسليم مجاني للطلبات داخل سموحة والعطارين.</p>
+        <div class="pts">
+          <div><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>تشخيص مجاني قبل أي إصلاح</div>
+          <div><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>ضمان 3 شهور على كل إصلاح</div>
+          <div><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>دفع بعد الاستلام أو في الفرع</div>
+        </div>
+      </div>
+      <form id="bookForm" novalidate>
+        <div id="bookFields">
+          <div class="row2">
+            <div class="fld"><label>الاسم</label><input id="bName" placeholder="اسمك"><div class="err">اكتب اسمك</div></div>
+            <div class="fld"><label>الموبايل</label><input id="bPhone" placeholder="01xxxxxxxxx" inputmode="numeric"><div class="err">رقم مصري صحيح</div></div>
+          </div>
+          <div class="row2">
+            <div class="fld"><label>الماركة</label><select id="bBrand"><option>آيفون</option><option>سامسونج</option><option>شاومي</option><option>أوبو</option><option>ريلمي</option><option>هونر</option><option>فيفو</option><option>ون بلس</option></select></div>
+            <div class="fld"><label>الموديل</label><input id="bModel" placeholder="مثال: iPhone 13"><div class="err">اكتب الموديل</div></div>
+          </div>
+          <div class="fld"><label>المشكلة</label><select id="bIssue"><option>شاشة مكسورة</option><option>بطارية بتخلص بسرعة</option><option>مش بيشحن</option><option>كاميرا</option><option>سوفت وير / بيهنج</option><option>وقع في مياه</option><option>مشكلة تانية</option></select></div>
+          <div class="seg"><button type="button" class="on" id="segHome">استلام من البيت</button><button type="button" id="segBranch">هاجي الفرع</button></div>
+          <div class="fld" id="bAddrWrap"><label>العنوان</label><input id="bAddr" placeholder="المنطقة، الشارع، رقم العمارة"><div class="err">اكتب العنوان</div></div>
+          <div class="fld"><label>ملاحظات (اختياري)</label><input id="bNote" placeholder="أي تفاصيل تساعدنا"></div>
+          <button type="submit" class="submit">تأكيد الحجز</button>
+          <div class="note">بالضغط على تأكيد أنت موافق على التواصل معاك على نفس الرقم.</div>
+        </div>
+        <div id="bookDone" hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="blk d-only" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead" style="justify-content:center;text-align:center"><div><span class="eyebrow">أسئلة متكررة</span><h2 style="margin-top:10px">قبل ما تسأل</h2></div></div>
+    <div class="faq">
+      <div class="q"><button onclick="tq(this)">هل الضمان بيفتح الجهاز تاني؟ <span>+</span></button><div class="a">الضمان 3 شهور على قطعة الغيار والمصنعية. لو العيب رجع في نفس القطعة بنصلّحها مجاناً. الضمان مش بيغطي الكسر أو المياه بعد الإصلاح.</div></div>
+      <div class="q"><button onclick="tq(this)">الأسعار بتتغير بعد الفحص؟ <span>+</span></button><div class="a">السعر اللي بنقوله تقديري. بعد الفحص لو العيب مختلف بنبعتلك السعر الجديد وصور العيب، ومش بنبدأ شغل غير بموافقتك.</div></div>
+      <div class="q"><button onclick="tq(this)">البيانات بتفضل موجودة؟ <span>+</span></button><div class="a">في إصلاحات الشاشة والبطارية البيانات بتفضل زي ما هي. في السوفت وير بناخد نسخة احتياطية الأول لو الجهاز بيفتح.</div></div>
+      <div class="q"><button onclick="tq(this)">بتستلموا من أماكن تانية؟ <span>+</span></button><div class="a">الاستلام مجاني في سموحة والعطارين والمنشية. العجمي والمنتزه فيهم رسوم 30 جنيه للاستلام والتسليم.</div></div>
+      <div class="q"><button onclick="tq(this)">بتصلّحوا أجهزة قديمة؟ <span>+</span></button><div class="a">بنصلّح من آيفون 6 لحد 15، ومن سامسونج كل الموديلات الشائعة، وشاومي وأوبو وريلمي. ابعتلنا الموديل على واتساب وهنقولك لو القطعة متوفرة.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand" style="margin-bottom:11px"><div class="mk"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><div><b>دوك موبايل</b><small>DOC MOBILE LAB</small></div></div>
+        <p>ورشة صيانة موبايلات في سموحة، بنشخّص الأول وبنصلّح بقطع أصلية أو بجودة أصلية، وبضمان مكتوب.</p>
+        <div class="soc">
+          <a href="https://wa.me/201067763081" target="_blank" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-12.6 7.3L3 20l1.3-5.2A8.4 8.4 0 1121 11.5z"/></svg></a>
+          <a href="tel:01067763081" aria-label="اتصال"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></a>
+          <a href="#book" aria-label="حجز"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg></a>
+        </div>
+      </div>
+      <div><h4>الخدمات</h4><a href="#services">شاشات</a><a href="#services">بطاريات</a><a href="#services">مدخل شحن</a><a href="#services">سوفت وير</a></div>
+      <div><h4>الفرع</h4><a href="#book">شارع فوزي معاذ، سموحة</a><a href="tel:01067763081" dir="ltr">01067763081</a><p>السبت — الخميس<br>11 ص — 10 م</p></div>
+      <div><h4>الضمان</h4><p>3 شهور على القطعة<br>والمصنعية</p><p style="margin-top:8px">فحص مجاني<br>قبل أي إصلاح</p></div>
+    </div>
+    <div class="base">
+      <div>© 2026 دوك موبايل — كل الحقوق محفوظة</div>
+      <div>تصميم وتطوير: <b>عمرو محمد</b> · <b dir="ltr">01067763081</b></div>
+    </div>
+  </div>
+</footer>
+<!-- mobile quote -->
+<div class="msec m-only" id="mquote">
+  <div class="sh"><h2>اعرف السعر</h2><span>من غير ما تيجي</span></div>
+  <div class="ichips" id="michips"></div>
+  <div class="mquote"><div><span>السعر التقديري</span><b id="mPrice">— ج</b></div><a href="#mbook">احجز</a></div>
+</div>
+
+<!-- mobile services -->
+<div class="msec m-only">
+  <div class="sh"><h2>الخدمات</h2><span>أسعار تبدأ من</span></div>
+  <div class="msvc">
+    <div class="msrow"><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 6h6M9 10h6"/></svg></div><div class="n"><b>تغيير شاشة</b><p>شاشات بجودة أصلية + اختبار لمس</p></div><div class="p">650 ج</div></div>
+    <div class="msrow"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4"/></svg></div><div class="n"><b>بطارية</b><p>سعة حقيقية وضمان سنة</p></div><div class="p">420 ج</div></div>
+    <div class="msrow"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 6h5a3 3 0 010 6H8a3 3 0 000 6h5"/></svg></div><div class="n"><b>مدخل شحن</b><p>تغيير المنفذ أو البوردة الفرعية</p></div><div class="p">280 ج</div></div>
+    <div class="msrow"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/></svg></div><div class="n"><b>كاميرا وسوفت وير</b><p>بدون فقدان بيانات</p></div><div class="p">350 ج</div></div>
+    <div class="msrow"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></svg></div><div class="n"><b>وقع في مياه</b><p>تنظيف بوردة بالموجات</p></div><div class="p">450 ج</div></div>
+  </div>
+</div>
+
+<!-- mobile steps -->
+<div class="msteps m-only">
+  <div class="sh" style="display:flex!important;align-items:center;justify-content:space-between;margin-bottom:6px"><h2 style="font-size:19px">بنشتغل إزاي</h2><span class="mono" style="font-size:10px;color:var(--violet)">4 STEPS</span></div>
+  <div class="mstep"><i>01</i><div><b>احجز أو كلّمنا</b><span>وهنبعتلك السعر التقديري على واتساب</span></div></div>
+  <div class="mstep"><i>02</i><div><b>استلام من البيت</b><span>سموحة، العطارين، العجمي</span></div></div>
+  <div class="mstep"><i>03</i><div><b>فحص وإصلاح</b><span>تقرير وصور قبل ما نبدأ</span></div></div>
+  <div class="mstep"><i>04</i><div><b>تسليم وضمان</b><span>ضمان 3 شهور مكتوب</span></div></div>
+</div>
+
+<!-- mobile booking -->
+<div class="mbook m-only" id="mbook">
+  <h3>احجز صيانة</h3>
+  <p>مندوبنا هيوصلك، والفحص مجاني.</p>
+  <form id="mBookForm" novalidate>
+    <div id="mBookFields">
+      <div class="row2">
+        <div class="fld"><label>الاسم</label><input id="mbName" placeholder="اسمك"><div class="err">اكتب اسمك</div></div>
+        <div class="fld"><label>الموبايل</label><input id="mbPhone" placeholder="01xxxxxxxxx" inputmode="numeric"><div class="err">رقم صحيح</div></div>
+      </div>
+      <div class="row2">
+        <div class="fld"><label>الماركة</label><select id="mbBrand"><option>آيفون</option><option>سامسونج</option><option>شاومي</option><option>أوبو</option><option>ريلمي</option><option>هونر</option></select></div>
+        <div class="fld"><label>الموديل</label><input id="mbModel" placeholder="iPhone 13"><div class="err">الموديل؟</div></div>
+      </div>
+      <div class="fld"><label>المشكلة</label><select id="mbIssue"><option>شاشة مكسورة</option><option>بطارية بتخلص بسرعة</option><option>مش بيشحن</option><option>كاميرا</option><option>سوفت وير</option><option>وقع في مياه</option></select></div>
+      <div class="fld"><label>العنوان (لو استلام من البيت)</label><input id="mbAddr" placeholder="المنطقة والشارع"></div>
+      <button type="submit" class="submit">تأكيد الحجز</button>
+    </div>
+    <div id="mBookDone" hidden></div>
+  </form>
+</div>
+
+<div class="mfaq m-only">
+  <div class="sh" style="display:flex!important;align-items:center;justify-content:space-between;margin-bottom:10px"><h2 style="font-size:19px">أسئلة متكررة</h2></div>
+  <div class="faq">
+    <div class="q"><button onclick="tq(this)">الضمان بيغطي إيه؟ <span>+</span></button><div class="a">3 شهور على القطعة والمصنعية. لو نفس العيب رجع بنصلّحه مجاناً.</div></div>
+    <div class="q"><button onclick="tq(this)">السعر بيتغير بعد الفحص؟ <span>+</span></button><div class="a">بنبعتلك السعر النهائي وصور العيب، ومش بنبدأ غير بموافقتك.</div></div>
+    <div class="q"><button onclick="tq(this)">البيانات بتفضل؟ <span>+</span></button><div class="a">في الشاشة والبطارية آه. في السوفت وير بناخد نسخة احتياطية الأول.</div></div>
+  </div>
+</div>
+
+<nav class="mbnav m-only">
+  <a href="#" class="on"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>الرئيسية</a>
+  <a href="#mquote"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>السعر</a>
+  <a href="#mbook"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>احجز</a>
+  <a href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>اتصل</a>
+</nav>
+<script>
+const BRANDS=[{k:'iphone',n:'آيفون',m:2.8},{k:'samsung',n:'سامسونج',m:1.6},{k:'xiaomi',n:'شاومي',m:1.1},{k:'oppo',n:'أوبو',m:1.1},{k:'realme',n:'ريلمي',m:1.0},{k:'honor',n:'هونر',m:1.15},{k:'vivo',n:'فيفو',m:1.1},{k:'oneplus',n:'ون بلس',m:1.4}];
+const ISSUES=[
+ {k:'screen',n:'شاشة',base:650,ic:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 6h6M9 10h6"/>'},
+ {k:'battery',n:'بطارية',base:420,ic:'<rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4"/>'},
+ {k:'charge',n:'مدخل شحن',base:280,ic:'<path d="M12 2v20M8 6h5a3 3 0 010 6H8a3 3 0 000 6h5"/>'},
+ {k:'camera',n:'كاميرا',base:350,ic:'<circle cx="12" cy="12" r="3.2"/><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/>'},
+ {k:'software',n:'سوفت وير',base:150,ic:'<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/>'},
+ {k:'water',n:'وقع في مياه',base:450,ic:'<path d="M12 2s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/>'}
+];
+let qBrand='iphone', qIssue='screen', delivery='home';
+function price(){const b=BRANDS.find(x=>x.k===qBrand), i=ISSUES.find(x=>x.k===qIssue); return Math.round(b.m*i.base/10)*10;}
+function drawCalc(){
+  const bg=document.getElementById('bgrid');
+  if(bg) bg.innerHTML=BRANDS.map(b=>`<button class="${b.k===qBrand?'on':''}" onclick="pickBrand('${b.k}')">${b.n}</button>`).join('');
+  const ig=document.getElementById('igrid');
+  if(ig) ig.innerHTML=ISSUES.map(i=>`<button class="${i.k===qIssue?'on':''}" onclick="pickIssue('${i.k}')"><svg viewBox="0 0 24 24">${i.ic}</svg>${i.n}</button>`).join('');
+  const p=document.getElementById('qPrice');
+  if(p) p.innerHTML=price().toLocaleString('en-US')+' <small>ج</small>';
+  const mp=document.getElementById('mPrice');
+  if(mp) mp.textContent=price().toLocaleString('en-US')+' ج';
+  const chips=document.getElementById('michips');
+  if(chips) chips.innerHTML=ISSUES.map(i=>`<button class="${i.k===qIssue?'on':''}" onclick="pickIssue('${i.k}')">${i.n}</button>`).join('');
+}
+function pickBrand(k){qBrand=k;drawCalc();}
+function pickIssue(k){qIssue=k;drawCalc();}
+function goBook(){const el=document.getElementById('book');if(el)el.scrollIntoView({behavior:'smooth'});}
+function tq(btn){btn.parentElement.classList.toggle('on');}
+function setDelivery(t){delivery=t;const h=document.getElementById('segHome'),b=document.getElementById('segBranch'),w=document.getElementById('bAddrWrap');
+ if(h)h.classList.toggle('on',t==='home'); if(b)b.classList.toggle('on',t==='branch'); if(w)w.style.display=t==='home'?'block':'none';}
+function bad(el,is){if(el)el.parentElement.classList.toggle('bad',is);return is;}
+function doBook(ids,doneId){
+  const g=id=>document.getElementById(id);
+  const name=g(ids.name),phone=g(ids.phone),model=g(ids.model),brand=g(ids.brand),issue=g(ids.issue),addr=g(ids.addr);
+  let err=false;
+  err=bad(name,!name||name.value.trim().length<3)||err;
+  err=bad(phone,!phone||!/^01[0125][0-9]{8}$/.test(phone.value.trim()))||err;
+  err=bad(model,!model||model.value.trim().length<2)||err;
+  if(addr&&delivery==='home') err=bad(addr,addr.value.trim().length<5)||err;
+  if(err) return;
+  const no='DM-'+Math.floor(100000+Math.random()*900000);
+  const est=price();
+  const lines=[`تذكرة صيانة ${no}`,`الجهاز: ${brand.value} ${model.value.trim()}`,`المشكلة: ${issue.value}`,`السعر التقديري: ${est.toLocaleString('en-US')} ج`,`الاسم: ${name.value.trim()}`,`الموبايل: ${phone.value.trim()}`,addr&&addr.value.trim()?`العنوان: ${addr.value.trim()}`:'الاستلام من الفرع'];
+  const wa='https://wa.me/201067763081?text='+encodeURIComponent(lines.join('\n'));
+  const box=g(doneId);
+  box.hidden=false;
+  box.innerHTML=`<div class="ticket"><div class="ok"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+   <h3>تم حجز تذكرة يا ${name.value.trim().split(' ')[0]}</h3>
+   <p>هنتواصل معاك خلال 15 دقيقة لتأكيد ميعاد الاستلام.</p>
+   <div class="no">${no}</div>
+   <div class="det"><div><span>الجهاز</span><b>${brand.value} ${model.value.trim()}</b></div>
+     <div><span>المشكلة</span><b>${issue.value}</b></div>
+     <div><span>السعر التقديري</span><b>${est.toLocaleString('en-US')} ج</b></div>
+     <div><span>الضمان</span><b>3 شهور</b></div></div>
+   <a class="wa" href="${wa}" target="_blank">ابعت التذكرة على واتساب</a></div>`;
+  const fields=box.previousElementSibling; if(fields) fields.hidden=true;
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  drawCalc();
+  const f1=document.getElementById('bookForm');
+  if(f1) f1.addEventListener('submit',e=>{e.preventDefault();doBook({name:'bName',phone:'bPhone',model:'bModel',brand:'bBrand',issue:'bIssue',addr:'bAddr'},'bookDone');});
+  const f2=document.getElementById('mBookForm');
+  if(f2) f2.addEventListener('submit',e=>{e.preventDefault();doBook({name:'mbName',phone:'mbPhone',model:'mbModel',brand:'mbBrand',issue:'mbIssue',addr:'mbAddr'},'mBookDone');});
+  const sh=document.getElementById('segHome'), sb=document.getElementById('segBranch');
+  if(sh) sh.onclick=()=>setDelivery('home');
+  if(sb) sb.onclick=()=>setDelivery('branch');
+});
+drawCalc();
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault();});
+document.addEventListener('keydown',e=>{
+  const k=e.key.toLowerCase();
+  if(e.key==='F12')e.preventDefault();
+  if((e.ctrlKey||e.metaKey)&&['u','s','p','a','c'].includes(k)&&e.target.tagName!=='INPUT'&&e.target.tagName!=='TEXTAREA')e.preventDefault();
+});
+</script>
+</body>
+</html>
